@@ -1,0 +1,2 @@
+# mincode
+mincode ( viết tắt của `minimal code` ) là một ngôn ngữ lập trình thủ tục tối giản , gọn gành , sạch sẽ . Mục đích của mincode là để giảm bớt rào cản nhập môn đến mức tối đa ( bản thân nó có ít khái niệm hơn rất nhiều so với các ngôn ngữ khác như Python và Golang ) , Giúp lập trình tiết kiệm thời gian hơn . Và mincode sẽ thật sự rất thú vị nếu bạn là một người yêu thích lập trình hướng thủ tục , bởi gần như toàn bộ ngữ pháp của nó được lấy cảm hứng từ C. Triết lý của mincode là "Học ít hơn để làm được nhiều việc hơn".
